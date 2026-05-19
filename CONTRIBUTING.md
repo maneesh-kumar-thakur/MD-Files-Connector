@@ -5,7 +5,7 @@ Thank you for your interest in contributing!
 ## Setup
 
 ```bash
-git clone https://github.com/Maneesh-Relanto/md-connector
+git clone https://github.com/maneesh-kumar-thakur/md-connector
 cd md-connector
 pip install -r requirements-dev.txt
 ```
