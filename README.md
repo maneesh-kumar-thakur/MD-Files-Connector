@@ -1,8 +1,8 @@
 # 📋 MD Files Connector
 
-[![CI](https://github.com/Maneesh-Relanto/MD-Files-Connector/actions/workflows/ci.yml/badge.svg)](https://github.com/Maneesh-Relanto/MD-Files-Connector/actions/workflows/ci.yml)
+[![CI](https://github.com/maneesh-kumar-thakur/MD-Files-Connector/actions/workflows/ci.yml/badge.svg)](https://github.com/maneesh-kumar-thakur/MD-Files-Connector/actions/workflows/ci.yml)
 [![GitHub Marketplace](https://img.shields.io/badge/marketplace-MD%20Files%20Connector-blue?logo=github)](https://github.com/marketplace/actions/md-files-connector)
-[![GitHub release](https://img.shields.io/github/v/release/Maneesh-Relanto/MD-Files-Connector)](https://github.com/Maneesh-Relanto/MD-Files-Connector/releases/latest)
+[![GitHub release](https://img.shields.io/github/v/release/maneesh-kumar-thakur/MD-Files-Connector)](https://github.com/maneesh-kumar-thakur/MD-Files-Connector/releases/latest)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue?logo=python&logoColor=white)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Works with any language](https://img.shields.io/badge/works%20with-any%20language-blueviolet)](#-privacy--security)
@@ -56,13 +56,13 @@ README honest.
 
 ```bash
 # with curl
-curl -O https://raw.githubusercontent.com/Maneesh-Relanto/MD-Files-Connector/main/md_connector.py
+curl -O https://raw.githubusercontent.com/maneesh-kumar-thakur/MD-Files-Connector/main/md_connector.py
 
 # or with wget
-wget https://raw.githubusercontent.com/Maneesh-Relanto/MD-Files-Connector/main/md_connector.py
+wget https://raw.githubusercontent.com/maneesh-kumar-thakur/MD-Files-Connector/main/md_connector.py
 ```
 
-Or just [download md_connector.py](https://raw.githubusercontent.com/Maneesh-Relanto/MD-Files-Connector/main/md_connector.py) and drop it anywhere in your project.
+Or just [download md_connector.py](https://raw.githubusercontent.com/maneesh-kumar-thakur/MD-Files-Connector/main/md_connector.py) and drop it anywhere in your project.
 
 ### Step 2 — Install the only dependency
 
@@ -110,7 +110,7 @@ jobs:
 
       - name: Run MD Files Connector
         id: md-connector
-        uses: Maneesh-Relanto/MD-Files-Connector@v1
+        uses: maneesh-kumar-thakur/MD-Files-Connector@v1
         with:
           project-root: "."
           exclude-dirs: "node_modules .git venv .venv __pycache__ dist build"

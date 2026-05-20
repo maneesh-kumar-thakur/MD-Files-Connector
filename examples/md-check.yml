@@ -27,7 +27,7 @@ jobs:
 
       - name: Run MD Files Connector
         id: md-connector
-        uses: Maneesh-Relanto/MD-Files-Connector@v1
+        uses: maneesh-kumar-thakur/MD-Files-Connector@v1
         with:
           project-root: "."
           exclude-dirs: "node_modules .git venv .venv __pycache__ dist build"

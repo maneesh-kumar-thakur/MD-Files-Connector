@@ -3,7 +3,7 @@ name: Feature request
 about: Suggest an idea or improvement
 title: "[Feature] "
 labels: enhancement
-assignees: Maneesh-Relanto
+assignees: maneesh-kumar-thakur
 ---
 
 ## Summary
